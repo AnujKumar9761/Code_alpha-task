@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1 class="gallery-title">Beautiful Image Gallery</h1>
+        <p class="gallery-subtitle">Explore stunning photography across different categories</p>
+    </header>
+
+    <section class="filter-section">
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="city">City</button>
+            <button class="filter-btn" data-filter="animals">Animals</button>
+            <button class="filter-btn" data-filter="food">Food</button>
+            <button class="filter-btn" data-filter="superbikes">Super Bikes</button>
+        </div>
+    </section>
+
+    <main class="gallery-container">
+        <div class="gallery-grid" id="galleryGrid"></div>
+    </main>
+
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev">&#10094;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" class="lightbox-image" id="lightboxImage">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext">&#10095;</button>
+    </div>
+
+    <nav class="gallery-nav">
+        <button class="nav-btn" id="prevBtn">
+            <span class="nav-icon">&#10094;</span>
+            <span class="nav-label">Previous</span>
+        </button>
+        <span class="page-info" id="pageInfo">Page 1 of 1</span>
+        <button class="nav-btn" id="nextBtn">
+            <span class="nav-label">Next</span>
+            <span class="nav-icon">&#10095;</span>
+        </button>
+    </nav>
+
+    <footer class="footer">
+        <p>&copy; 2026 Image Gallery. Crafted with care.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
